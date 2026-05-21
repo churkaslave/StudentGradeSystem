@@ -1,0 +1,8 @@
+D:\Tutorial\Grades\bin\Debug\Grades.exe.config
+D:\Tutorial\Grades\bin\Debug\Grades.exe
+D:\Tutorial\Grades\bin\Debug\Grades.pdb
+D:\Tutorial\Grades\obj\Debug\Grades.csproj.AssemblyReference.cache
+D:\Tutorial\Grades\obj\Debug\Grades.csproj.CoreCompileInputs.cache
+D:\Tutorial\Grades\obj\Debug\Grades.exe
+D:\Tutorial\Grades\obj\Debug\Grades.pdb
+D:\Tutorial\Grades\obj\Debug\Grades.exe.config
